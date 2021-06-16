@@ -19,7 +19,7 @@
 <br>
 
 ## 🔧 FrontEnd 기술스택
-- 웹표준 및 웹 접근성을 준수하였으며 반응형 웹으로 모바일, 테블릿에도 동작이 가능하도록 구현했습니다.
+웹표준 및 웹 접근성을 준수하였으며 반응형 웹으로 모바일, 테블릿에도 유연하게 동작되도록 구현했습니다. <BR>
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=React&logoColor=white"/> <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=HTML5&logoColor=white"/> <img src="https://img.shields.io/badge/Emotion-DB7093?style=flat-square&logo=Styled-components&logoColor=white"/> <img src="https://img.shields.io/badge/Recoil-001add?style=flat-square&logoColor=white"/> <img src="https://img.shields.io/badge/Next-000000?style=flat-square&logo=Next.js&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=TypeScript&logoColor=white"/> <img src="https://img.shields.io/badge/Prettier-F7B93E?style=flat-square&logo=Prettier&logoColor=white"/> <img src="https://img.shields.io/badge/Eslint-4B3263?style=flat-square&logo=Eslint&logoColor=white"/> 
 
 <br>
